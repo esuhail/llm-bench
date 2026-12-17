@@ -64,8 +64,6 @@ Each model answers 3 prompts, 3 times each, with identical settings. A few thing
 
 The public site runs on Render's free tier with a free Neon Postgres database (`render.yaml` has the config). Locally, results go to a SQLite file instead. Locally run copies can share results with the public site, which improves the estimates for everyone.
 
-The free tier sleeps when idle, so the first visit after a while can take about a minute to load.
-
 ## Stack
 
 Python, FastAPI, SQLite or Postgres, and plain JavaScript (no build step).
